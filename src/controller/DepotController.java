@@ -12,7 +12,6 @@ import util.ReportWriter;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
-/** MVC controller coordinating model operations and notifying observers. */
 public class DepotController {
     public interface DepotListener {
         void onDepotUpdated();
